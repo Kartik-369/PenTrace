@@ -1,1 +1,1 @@
-"# Handwritting recognition from pen motion" 
+# Handwritting recognition from pen motion
